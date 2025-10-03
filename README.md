@@ -1,0 +1,1 @@
+As part of my front end fundamentals class I wanted to simulate a zen garden used in many meditative practices. The simple design allows for the same sense of calm that a physical garden would create.
